@@ -1,0 +1,14 @@
+{
+  "id": "com.mickyd124.cloudstream.webos",
+  "version": "1.0.0",
+  "vendor": "mickyd124",
+  "type": "web",
+  "main": "index.html",
+  "title": "CloudStream TV",
+  "icon": "icon.png",
+  "largeIcon": "icon160.png",
+  "resolution": "1920x1080",
+  "bgColor": "#0b1421",
+  "disableBackHistoryAPI": true,
+  "uiRevision": 2
+}

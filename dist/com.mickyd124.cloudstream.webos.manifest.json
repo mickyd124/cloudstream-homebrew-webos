@@ -1,0 +1,14 @@
+{
+  "id": "com.mickyd124.cloudstream.webos",
+  "version": "1.0.0",
+  "type": "web",
+  "title": "CloudStream TV",
+  "appDescription": "Independent webOS media client for your authorized HLS, video, M3U and JSON sources.",
+  "iconUri": "https://raw.githubusercontent.com/mickyd124/cloudstream-homebrew-webos/main/app/icon160.png",
+  "sourceUrl": "https://github.com/mickyd124/cloudstream-homebrew-webos",
+  "rootRequired": false,
+  "ipkUrl": "https://raw.githubusercontent.com/mickyd124/cloudstream-homebrew-webos/main/dist/com.mickyd124.cloudstream.webos_1.0.0_all.ipk",
+  "ipkHash": {
+    "sha256": "a1015937c1f0f8b05f978f2a4ef2492058689b2e40785459814569ed084a8e33"
+  }
+}
